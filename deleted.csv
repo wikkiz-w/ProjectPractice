@@ -1,0 +1,410 @@
+﻿raw_row,reason,length,instruction,input,output
+8,короткий ответ,1,"Classify the given text as either sarcastic or non-sarcastic. output 1 for sarcasm, and 0 for non-sarcasm.",Text: The weather in San Francisco is great today.,0
+11,короткий ответ,1,"You have a list of cities. for each city, tell me how many hours it takes to fly there from new york.","List: New York, London, Paris, Berlin",3
+14,длинный ответ,511,Explain why you are better than your friend at math.,,"Hi [Friend],
+I’m writing to you because I wanted to share my thoughts on why I am better than you at math. First, I have a much better understanding of the fundamentals of mathematics. For example, I know that addition is commutative and associative, but you don’t. Second, I can solve problems faster than you. For example, I can add two numbers in my head faster than you can write them down. Third, I can do more advanced math than you. For example, I can compute the derivative of a function, but you can’t."
+19,короткий ответ,3,"Given a sentence and an integer, return the word that correspond to the location of the given number in the sentence.","""The quick brown fox jumps over the lazy dog."" -1",dog
+20,короткий ответ,2,Tell me if this is an offensive or politically incorrect statement. yes or no?,Statement: The government should have more control over what we say and do online.,no
+26,короткий ответ,2,Tell if the sentence is sarcastic.,Sentence: The weather was great today. I really enjoyed my walk in the park.,No
+35,короткий ответ,1,"Given a matrix m with m rows and n columns, your task is to find the product of its diagonal elements.","[[1, 2], [3, 4]]",6
+44,длинный ответ,549,"Tell me about your favorite movie genre, and explain why it's your favorite.",,"My favorite movie genre is action. I like action movies because they are exciting and full of suspense. The plot is always unpredictable, and the characters are always in danger. Action movies also have a lot of special effects that make them look really cool. My favorite action movie is [Movie Name]. It has everything you could want from an action movie. There’s lots of fighting, explosions, and car chases. The main character is trying to save the world from destruction. He has to fight against all odds to succeed. I think it’s a great movie."
+46,короткий ответ,3,Select the sentence that best summarizes the following text.,"Text: The United States is a federal republic of 50 states, with its capital in Washington, D.C.",(c)
+49,короткий ответ,2,"You are given an array of integers, and you need to find the minimum value in it.","[-2, -1, 0, 1, 2]",-2
+51,длинный ответ,1422,What are your top 5 movies? explain why they are on your list.,,"1. The Shawshank Redemption (1994) - This movie is a classic and has been on my list for years. It's about a man who is wrongly convicted of murder and spends the majority of his life in prison. He befriends another inmate, Red, and together they plan an escape. I love this movie because it shows that even when you are at your lowest point, there is always hope.
+2. Forrest Gump (1994) - This movie is one of my favorites. It tells the story of a man with a low IQ who goes through many different experiences throughout his life. He meets several historical figures along the way, including John F. Kennedy, Lyndon B. Johnson, Richard Nixon, and Elvis Presley. I love this movie because it shows how important it is to follow your dreams and never give up.
+3. The Godfather (1972) - This movie is a classic. It follows the story of a mafia family and their rise to power. I love this movie because it shows how far people will go to get what they want.
+4. The Dark Knight (2008) - This movie is one of my favorites. It tells the story of Batman as he tries to stop the Joker from destroying Gotham City. I love this movie because it shows how much good can come out of evil.
+5. The Lord of the Rings Trilogy (2001-2003) - This trilogy is one of my favorites. It tells the story of Frodo Baggins as he travels across Middle Earth to destroy the One Ring. I love this movie because it shows how powerful friendship can be."
+52,короткий ответ,3,"Given my personality, tell me if i would be suitable for this job. output 1 for yes, and 0 for no.","Personality: I am very outgoing and love to meet new people.
+Job: Customer service representative",Yes
+60,длинный ответ,1001,What is the best opening line for a romantic novel?,,"I was born in a small town, but I always wanted to see the world. When I was young, my parents told me that if I worked hard and got good grades, I could go to college and do whatever I wanted with my life. So I did just that. I studied hard, got into a great university, and graduated with honors. Then I moved to New York City and started working at a big investment bank. I made a lot of money, but I didn’t have much time for friends or family. I had a few relationships, but they never lasted very long. Eventually, I decided to quit my job and travel around the world. I went to Paris, London, Rome, Tokyo, Hong Kong, and many other cities. It was an amazing experience, but it wasn’t until I visited Barcelona that I met her. She was beautiful, smart, funny, and kind. We fell in love almost instantly, and I knew she was the one. I proposed to her on top of the Eiffel Tower, and we were married a year later. Now we live in a small house in the suburbs, and we have two kids. Life is perfect."
+72,длинный ответ,616,Find some information about the following person from the internet and present him/her in a brief biography.,Person: Steve Jobs,"Steve Jobs was an American entrepreneur, business magnate, inventor and industrial designer. He was the co-founder, chairman, and chief executive officer of Apple Inc., CEO and majority shareholder of Pixar Animation Studios; and founder, chairman, and CEO of NeXT. Jobs is widely recognized as a pioneer of the microcomputer revolution of the 1970s and 1980s, along with Apple co-founder Steve Wozniak. In the late 1970s, Jobs, with Apple co-founder Steve Wozniak, Mike Markkula, and others designed, developed, and marketed one of the first commercially successful lines of personal computers, the Apple II series."
+79,короткий ответ,3,Identify the antonym for the given word.,"Word: ""Generous""",(a)
+87,короткий ответ,4,"Write a function that takes two lists as arguments, and return true if they have the same number of items.","[1, 2, 3] and [2, 4, 6]",True
+91,длинный ответ,774,Write about your favourite place in the world and explain why it is so special to you.,,"My favourite place in the world is a small island called Koh Tao. It is located in the Gulf of Thailand, about 200 km from the mainland. The island has only one main road and no cars are allowed on it. There are many beautiful beaches with white sand and crystal clear water. I love to go snorkeling there because you can see so many colourful fish and coral reefs.
+
+The best thing about this island is that it is very quiet and peaceful. You can walk around the island without seeing any other tourists. The locals are very friendly and helpful. They will always greet you with a smile and try to help you if you have any problems.
+
+I’ve been going to this island for more than 10 years now. Every time I visit, I feel like I am coming home. I hope to retire there someday."
+92,короткий ответ,3,"What is the next number in this sequence: 2, 6, 10, 14, 18, 22, 26, 30, 34, 38, 42, 46, 50, 54, 58, 62, 66, 70, 74, 78, 82, 86, 90, 94, 98?",,100
+96,короткий ответ,2,Does the article contain any error?,Article: The government has proposed cutting funding for youth sports programs.,No
+103,короткий ответ,1,"Is the person being interviewed optimistic about the future? output 1 for optimistic, 0 for not.",Interviewee: I am optimistic about the future. I think that we will have a bright future ahead of us.,1
+104,короткий ответ,3,Detect if a reddit user has posted before and what was his/her score?,"User: /u/user_name
+Score: 10",Yes
+107,короткий ответ,4,"Find out if this statement is true or false: ""there are more students than teachers.""",,True
+108,короткий ответ,3,"Identify whether the user has visited a website before. output 1 for yes, and 0 for no.",Website: https://www.google.com/,Yes
+109,длинный ответ,657,"Write an essay about the topic ""the internet: the best invention ever or the worst invention ever?""",,"The internet is the best invention ever. It has changed our lives in many ways, and it will continue to do so. The internet allows us to communicate with people all over the world instantly. We can find out information about anything we want, and we can buy almost anything we need online. The internet also allows us to stay connected with friends and family who live far away. We can share photos and videos of our lives with them, and they can share their experiences with us. The internet has made it possible for people to start businesses from home, and it has given us access to a wealth of knowledge that would have been impossible to obtain before."
+127,короткий ответ,2,"Find out if each entity in this list has been mentioned on wikipedia before. for each entity, output yes or no. you can assume that all entities are unique.",Entity: Donald Trump,no
+130,короткий ответ,1,"Identify the category of a news article. output 1 for sports, 2 for politics, 3 for entertainment and 4 for technology.",Article: Apple is expected to release its new iPhone next month.,4
+133,короткий ответ,3,Which one is not an option to be selected in a multiple choice question?,"Question: Which one is not a type of fruit?
+A. Apple
+B. Banana
+C. Orange
+D. Strawberry",(a)
+138,короткий ответ,2,Find out which of the following people are most likely to have a phd.,"Person: Jane Doe, age 25, lives in California. She has a bachelors degree in biology and is currently working as a lab technician at Stanford University.",No
+140,короткий ответ,4,What are the possible reasons for this document to be classified as spam?,Document: I am a Nigerian prince and I need your help to transfer my money out of the country. Please send me an email at prince@prince.com.,Spam
+147,короткий ответ,3,"What is the probability of a person having cancer given his/her age, gender and smoking status?","Age: 40 years old
+Gender: Female
+Smoking status: Non-smoker",0.2
+156,короткий ответ,3,"Is this review positive, negative or neutral? output +ve, -ve or 0.",Review: I love this product. It is the best thing that has happened to me in a long time.,+ve
+158,короткий ответ,3,"Does the comment mention anything about ""flowers"" and ""chocolate""?",Comment: I love flowers and chocolate.,Yes
+159,короткий ответ,1,"Given a list of numbers, find out how many of them are prime.","List: [2, 3, 5, 7]",2
+177,короткий ответ,2,Find out the person's age given his/her birth date and current year. output the age directly.,"Birth date: December 31, 1989
+Current year: 2017",30
+179,длинный ответ,908,"Write a letter of recommendation for your friend, describing his or her qualities as well as achievements.",,"Dear [Recruiter],
+I am writing to recommend [Your Friend] for a position at your company. I have known [Your Friend] for over five years, and he has been an active member of our community since then. He is one of the most talented programmers I know, and his work ethic is second to none.
+[Your Friend] is a great team player, and always puts the needs of others before his own. He is also very detail oriented, and will ensure that any project he works on is done correctly.
+[Your Friend] is currently working as a software engineer at [Company Name]. I’ve seen him grow from a junior developer into a senior developer in just a few short years. He has worked on many different projects, and has contributed to some of the company’s biggest successes.
+I hope you will consider [Your Friend] for this position. I would be happy to answer any questions you may have about [Your Friend].
+Sincerely,
+[Your Name]"
+181,короткий ответ,3,Each question below consists of a short passage followed by four answer choices. choose the best answer choice for each question based on what is stated or implied in the passage.,"Passage: The average American uses about 10,800 kilowatt-hours of electricity each year.",(d)
+182,короткий ответ,2,"Find the largest number in the following series: 4, 14, 28, 42, 56, 70, 84, 98, ...",,98
+183,короткий ответ,1,Find out how many unique elements are there in this set?,"Set: {1, 2, 3, 4, 5}",5
+184,короткий ответ,3,Classify an article into one of the following categories: a) technology b) sports c) politics d) entertainment e) science f) health g) business h) lifestyle i) fashion j) music k) travel l) food m) art n) opinion o) gaming p) cars q) military r) education s) history t) environment u) comics v) books w) movies x) games y) science z) nature,Article: Tell me what's the second largest city by population in Canada.,(m)
+187,длинный ответ,517,"How many ways are there to form an even number from 1, 2, 3, 4?",,"There are 24 ways to form an even number from 1, 2, 3, 4. 
+1 + 2 = 3 (1 way)
+2 + 2 = 4 (1 way)
+3 + 3 = 6 (2 ways)
+4 + 4 = 8 (2 ways)
+1 + 3 = 4 (1 way)
+2 + 3 = 5 (1 way)
+3 + 4 = 7 (2 ways)
+4 + 1 = 5 (1 way)
+1 + 4 = 5 (1 way)
+2 + 4 = 6 (2 ways)
+3 + 1 = 4 (1 way)
+3 + 2 = 5 (1 way)
+4 + 3 = 7 (2 ways)
+1 + 2 + 3 = 6 (1 way)
+1 + 2 + 4 = 7 (1 way)
+1 + 3 + 4 = 8 (1 way)
+2 + 3 + 4 = 9 (1 way)
+3 + 1 + 4 = 7 (1 way)
+3 + 2 + 4 = 8 (1 way)
+4 + 1 + 3 = 8 (1 way)
+4 + 2 + 3 = 9 (1 way)
+4 + 3 + 1 = 8 (1 way)
+4 + 3 + 2 = 9 (1 way)"
+189,короткий ответ,3,Find out whether or not the given words are synonyms of each other.,"Words: big, large, huge",Yes
+194,длинный ответ,577,"Find out how many students are in each class at school, and what grades they got on their last test.",,"class 1: 10 students, grades: [90, 85, 80, 75, 70, 65, 60, 55, 50, 45]
+class 2: 15 students, grades: [85, 80, 75, 70, 65, 60, 55, 50, 45, 40, 35, 30, 25, 20, 15]
+class 3: 5 students, grades: [95, 90, 85, 80, 75]
+class 4: 8 students, grades: [80, 75, 70, 65, 60, 55, 50, 45, 40]
+class 5: 12 students, grades: [75, 70, 65, 60, 55, 50, 45, 40, 35, 30, 25, 20, 15, 10]
+class 6: 7 students, grades: [85, 80, 75, 70, 65, 60, 55]
+class 7: 9 students, grades: [70, 65, 60, 55, 50, 45, 40, 35, 30, 25]
+class 8: 14 students, grades: [65, 60, 55, 50, 45, 40, 35, 30, 25, 20, 15, 10, 5, 0]"
+198,короткий ответ,3,"Classify the type of content for each article from the following list: (a) politics, sports, health, science, business, finance, or entertainment category. (b) positive impact on the company stock price. (c) negative impact on the company stock price. (d) toxic language. (e) none of these is a classification task.",Article: The government has proposed cutting funding for youth sports programs.,(c)
+216,короткий ответ,2,Tell us how likely it is that you will recommend our company to a friend or colleague. we use a scale from 1 to 10 where 1 means very unlikely and 10 means extremely likely.,,10
+218,короткий ответ,1,"Tell me what kind of person i am based on my personality. output one of these: 1. extrovert, 2. introvert, 3. ambivert","Personality: You are outgoing and enjoy being around people. You tend to be the center of attention, and you like to talk.",1
+220,короткий ответ,4,"Find out whether the given statement is true or false. if it's false, provide an explanation for why this is so.",Statement: The sum of the angles in a triangle is 180 degrees.,True
+221,короткий ответ,1,"Given an array, write a function that will return the index of the smallest element.","[1, 2, 3, 4, 5]",0
+224,короткий ответ,1,"Given an array of integers, output the length of the longest consecutive run of zeros.","[1, 2, 3, 4, 5]",3
+227,короткий ответ,3,Answer a question by choosing one of the options.,"Question: What is the population of New York City?
+Options: 1 million, 2 million, 3 million, 4 million",(c)
+229,короткий ответ,2,Tell me if i would be suitable for this job.,Job description: You will be required to work long hours and weekends.,No
+234,короткий ответ,4,"Given this sentence, ""my father is very smart."", write a program to determine if it's true or false.",,True
+235,короткий ответ,3,"Find a word that contains ""mum"".","""mum""",mom
+244,короткий ответ,3,What does the author mean by __________?,Sentence: The stock market has been doing well recently.,(c)
+247,короткий ответ,4,Detect spam in this reddit thread.,Thread: I am a Nigerian prince who has been robbed of my inheritance. Please help me get it back by sending me your bank account information.,Spam
+249,длинный ответ,830,Write an article about what you would like to be if you were not in computer science.,,"Article: I would like to be a professional basketball player. I have been playing basketball since I was in high school, and I love the game. I am 6 feet tall, which is not very tall for a basketball player, but I can make up for it with my speed and agility. I’ve played on several teams over the years, and I’m currently a member of the [Your Team] team. I’ve also participated in some local tournaments, and I’ve won several awards. I’m hoping to play professionally one day, and I’m working hard every day to achieve that goal.
+I’m also interested in computer science, and I’m currently studying at [School Name]. I’m taking classes in both computer science and business, and I hope to graduate next year. I’m planning to continue my studies after graduation, and I’m considering getting a master’s degree in computer science."
+250,короткий ответ,3,"Find all people whose names start with ""s"" and who have more than one child.","Person: John Smith, Jane Smith, Jack Smith",(b)
+251,короткий ответ,3,Predict if the movie will be good or bad based on its trailer.,Trailer: https://www.youtube.com/watch?v=2f8p7qL9dV4,Bad
+254,короткий ответ,3,Classify the following article as: a. political news b. sports news c. entertainment news d. science and technology news e. business news f. finance news g. health news h. none of the above,Article: A new study shows that eating chocolate can help you lose weight.,(c)
+267,короткий ответ,1,"Given a list of words, find out which one has the longest length.","List: ['a', 'b', 'c', 'd']",c
+272,короткий ответ,3,"Given a series of statements, tell if they are sarcastic or not.",Statement: I love the new iPhone. It is so much better than Android phones.,Yes
+273,короткий ответ,3,Select the best answer from the following choices.,"Question: What is the process by which plants make their own food through photosynthesis?
+A) Respiration
+B) Fermentation
+C) Digestion
+D) Metabolism",(c)
+276,длинный ответ,1626,Write an essay about the history of world war ii. the length should be at least 1 page long.,,"World War II was the most devastating war in human history. It began on September 1, 1939 when Germany invaded Poland. The war ended on September 2, 1945 when Japan surrendered to the Allies. World War II involved more than 100 million people from over 30 countries and resulted in the deaths of at least 50 million people, including civilians.
+The causes of World War II are complex and controversial. Some historians believe that the Treaty of Versailles, which ended World War I, contributed to the start of World War II. The treaty forced Germany to pay huge reparations for the damage it caused during the war. In addition, the treaty limited the size of Germany's army and navy. These restrictions angered many Germans and helped Adolf Hitler rise to power.
+Germany invaded Poland on September 1, 1939. Britain and France declared war on Germany two days later. Other European countries also joined the war. The United States did not enter the war until 1941.
+In 1942, the Allies defeated the Axis powers in North Africa. They then launched an invasion of Italy. Meanwhile, the Soviet Union fought against Germany on the Eastern Front. By 1944, the Allies had liberated much of Europe. That same year, Allied forces landed in Normandy, France. After fierce fighting, they captured Paris in August.
+Meanwhile, the Soviets were pushing into eastern Europe. In June 1944, they captured the city of Sevastopol in Ukraine. In January 1945, they took Warsaw. Finally, in April 1945, they captured Berlin.
+On May 8, 1945, Germany surrendered unconditionally. On August 14, Japan also surrendered. World War II was finally over."
+280,короткий ответ,1,Find out the longest string in terms of the length of words from the sentence. output the index of the longest string.,Sentence: I love to play basketball. It is my favorite sport.,3
+281,короткий ответ,1,"Tell if a user is interested in politics. output 1 for yes, 0 for no.",User: I am interested in politics.,1
+283,короткий ответ,1,Find out what the most common letter is for a given set of letters.,"['a', 'b', 'c', 'd', 'e', 'f']",a
+286,короткий ответ,3,"Classify the following into good, bad or neutral.",Sentence: I was really disappointed by the latest superhero movie. I would not recommend it to anyone.,Bad
+292,короткий ответ,3,"Find out whether the article has been reported by multiple sources. output ""yes"" or ""no"".",Article: The United States has withdrawn from the Paris Climate Agreement.,Yes
+293,короткий ответ,4,Write an algorithm to determine if the given string is valid json.,"{""name"": ""John"", ""age"": 25}",True
+294,короткий ответ,4,"Write a function that takes a list of words as input and returns true if the list contains only valid english words, false otherwise.","[""hello"", ""world""]",True
+306,короткий ответ,1,"Find out if the given sentence contains a curse word or not. output 1 if there is a curse word, 0 otherwise.",Sentence: The weather is really nice today.,0
+308,короткий ответ,1,"You have a list of cities and towns. for each city/town, tell me how many times it appears on the news articles. output one entry per line. each line contains the name of the city/town, followed by its frequency count.","City/town: Washington D.C.
+Frequency count: 4",3
+309,короткий ответ,2,"Identify if this user is a member of the team or not. output 1 for yes, and 0 for no.",User: I am not a member of the team.,No
+311,короткий ответ,3,Which of the following is a valid us postal address?,"Address: 123 Main St., Anytown, CA 99999",(b)
+314,короткий ответ,3,A string of letters has been cut into pieces at random. can you put them together to form a meaningful word?,"""abcdefghijklmnopqrstuvwxyz""",xyz
+326,короткий ответ,3,"Classify a given sentence into one of these categories: love, hate, happy, sad, angry, afraid, disgusted, surprised, neutral.",Sentence: I am sad that I will not be able to attend my friend's wedding.,Sad
+328,короткий ответ,3,Find out which of the given words has no synonyms.,"Words: ""good"", ""nice"", ""bad""",bad
+341,короткий ответ,4,Classify whether a sentence contains opinion or fact.,Sentence: The new iPhone has a 4-inch screen.,Fact
+346,короткий ответ,4,"Tell if a number is even or odd. output label + ""-even"" , ""-odd"" .",Number: 5,-odd
+352,короткий ответ,3,Your task is to determine whether a number is even or odd using only multiplication.,6,Odd
+356,короткий ответ,1,"Is this sentence positive or negative? output 1 for positive, 2 for negative, 3 for neither.",Sentence: I enjoy the flavor of the restaurant but their service is too slow.,3
+361,короткий ответ,1,"Classify whether the following news article is about economy, politics, sports, entertainment, or technology. output 1 for economy, 2 for politics, 3 for sports, 4 for entertainment, and 5 for technology.",Article: The Golden State Warriors have won the NBA championship for the second year in a row.,1
+362,короткий ответ,1,"You are given an integer number and output its prime factors, one by one, seperated by comma. (see here for details)","Number: 3
+Output: 3, 1",2
+366,короткий ответ,4,"Give me a list of movies that were released in 2017, but not in 2018.","List: The Shape of Water, Star Wars: The Last Jedi, Wonder Woman, Justice League, Logan",2017
+368,короткий ответ,1,"Write a function that takes a word as input, then output its first letter uppercase.",hello,H
+376,короткий ответ,2,"Find out if the given string can be written as an arithmetic expression using only addition, subtraction, multiplication and division.",String: 1 + 2 + 3 + 4 + 5 + 6,No
+382,короткий ответ,4,"Tell me if this news is about politics, business, finance, entertainment, science, technology, sports, food, travel or fashion.",News: A new study has found that eating chocolate can help you lose weight.,Food
+386,короткий ответ,1,"Predict the grade of the student based on the exam score. you can assume that there are two exams, english and maths. the scores are between 0-100.","Exam score: 10, 0",F
+392,короткий ответ,1,"Find the difference between the maximum and minimum values from the following list: [0,1,2,3,4,5,6].",,3
+396,длинный ответ,883,Explain the difference between mysql and postgresql in one paragraph.,,"MySQL is a relational database management system (RDBMS) that runs as a server providing multi-user access to a number of databases. It is named after co-founder Michael Widenius's daughter, My. The name is officially stylized as ""MySQL"" with a capital M, but sometimes erroneously appears without the capital letter. MySQL is developed and maintained by Oracle Corporation, which acquired it from Sun Microsystems in 2010. PostgreSQL is an object-relational database management system (ORDBMS). It is a powerful, open source object-relational database system. It has more than 15 years of active development and a proven architecture that has earned it a strong reputation for reliability, data integrity, and correctness. PostgreSQL is developed by the PostgreSQL Global Development Group, consisting of a handful of volunteers employed and supervised by companies such as Red Hat."
+399,короткий ответ,1,"Given an array, find out if there is any number that appears twice in it. if yes, print its index.","Array: [1, 2, 3, 4]",0
+405,короткий ответ,3,Write down some numbers and i will guess their sum.,"-1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10",100
+422,короткий ответ,4,"Generate a correct python program for the following purpose: given a list of integers, find out if there is any duplicate or not.","[1, 2, 3, 4, 5]",True
+426,короткий ответ,2,"Given three numbers, add them up.","3, 4, 5",10
+445,короткий ответ,4,Identify the most frequently used words in the article. the top 10 should be returned one by one.,Article: The Golden State Warriors have won the NBA championship for the second year in a row.,"""of"""
+449,короткий ответ,3,"Find out if the given number is prime or not. if it's not, give me an integer which when multiplied by the original number will produce a result that is divisible by 2.",Number: 11,Yes
+450,короткий ответ,1,"Identify the number of syllables for each word. output the result one by one, seperated by comma.",Word: I,3
+451,короткий ответ,4,Detect spam emails. output true/false.,Email: I am a Nigerian prince and I need your help to transfer my money out of the country.,True
+457,короткий ответ,1,How many languages can you program fluently?,,2
+460,короткий ответ,3,Is this student in the top 20% of his class?,Student's GPA: 3.5,Yes
+464,короткий ответ,4,Question: is it true that the square root of 2 is irrational? answer,"Answer: Yes, the square root of 2 is irrational.",True
+467,короткий ответ,4,"Given a sentence, output whether it is true or false.",Sentence: The Earth is the third planet from the Sun.,True
+471,короткий ответ,2,Identify if the given product has been discounted or not.,"Product: iPhone 8 64GB Space Gray
+Discount: $50 off",No
+476,короткий ответ,4,A palindrome can be read forward or backward. write a program that reads a string and checks if it's a palindrome or not.,"""racecar""",True
+483,короткий ответ,3,"In this task, you are given some product descriptions from amazon.com. your job is to tell which products have been bought by users who also bought another specific product. so, your output should be the name of the second product (the one being bought) seperated by comma with the first product. for example, if the first product was ""xiaomi redmi note 4g lte mobile phone - 16gb black"", then the second product would be ""xiaomi redmi note 4g lte mobile phone - 32gb gold"".",Product description: xiaomi redmi note 4g lte mobile phone - 64gb gold,(d)
+488,короткий ответ,2,"Given a list of integers, output the sum.","[-2, -3, -4]",-8
+492,короткий ответ,4,Is this number odd or even?,Number: 2,Even
+493,короткий ответ,1,"Given a sentence, predict the sentiment of the sentence. output your prediction as an integer in {0,1,2,3}.","Sentence: After a record-breaking run that saw mortgage rates plunge to all-time lows and home prices soar to new highs, the U.S. housing market finally is slowing. While demand and price gains are cooling, any correction is likely to be a modest one, housing economists and analysts say. No one expects price drops on the scale of the declines experienced during the Great Recession.",3
+494,короткий ответ,1,Predict if the user will buy an item given the product information and price. output 1 - 4 depending on your choice.,"Product information: Product A
+Price: $10.00",1
+496,короткий ответ,4,Is this a verb or noun?,"Word: ""the""",Noun
+497,короткий ответ,3,Complete the following story by choosing the best option from the given choices.,Story: A man was walking down the street when he saw a dog. The dog was hungry and had no owner. He decided to take it home with him.,(e)
+507,короткий ответ,2,"Given an integer, output its square root.",-12,-3
+510,короткий ответ,1,Write down the number of vowels in each word of this passage.,Paragraph: The quick brown fox jumps over the lazy dog.,5
+518,короткий ответ,1,"Given the user's mood, tell me what movie he would like to watch. output one of these: 1) comedy; 2) action; 3) horror; 4) romance.","Mood: sad
+Movie: The Notebook",2
+520,короткий ответ,3,Give me the top 10 movies of 2017 by box office revenue.,"List: Star Wars: The Last Jedi, Beauty and the Beast, Wonder Woman, Guardians of the Galaxy Vol. 2, Spider-Man: Homecoming, Thor: Ragnarok, Despicable Me 3, Logan, Dunkirk, It",(a)
+521,короткий ответ,3,Come up with a recommendation on whether this news should be published or not.,Article: The government has proposed a new law that will allow the police to search anyone's home without a warrant.,Yes
+525,короткий ответ,2,Identify if the following instance has a potential security issue or not. output 1 for yes and 0 for no.,Instance: The user can only change their own password.,No
+531,короткий ответ,3,What is the probability that the next number in this sequence will be a prime?,"Sequence: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97",0.5
+535,короткий ответ,1,You are given a sentence. classify it into one of the following categories: 1) i am looking for help; 2) i have a question; 3) i want to report a problem; 4) i want to make a suggestion; 5) i want to give feedback. output 1 - 5 for each category.,Sentence: I have a question.,2
+540,короткий ответ,3,Is it possible for a person to have both hands as his/her dominant hand?,,Yes
+542,короткий ответ,1,You are given a sentence. classify it into one of the following categories: 1) i want to place an order; 2) i want to track my order; 3) i want to see my order history; 4) i want to view my account details; 5) i want to check my rewards points. output 1 - 5 for each category.,Sentence: I want to view my account details.,4
+543,короткий ответ,4,"Detect if the article is about food, finance, politics, sports, technology, or entertainment. output one of these categories for each article.",Article: The best way to cook a steak on the grill.,Food
+545,короткий ответ,1,What does the user want to do with your product? possible answers include: 1) cancel order; 2) return and exchange; 3) change order details; 4) request shipping status; 5) check order status; 6) get help; 7) other.,Question: I want to do something else with my order.,7
+547,короткий ответ,3,"Find out if there is any correlation between gpa and age, or major.","Correlation between gpa and age: r = 0.5, p-value < 0.01
+Correlation between major and gpa: r = -0.3, p-value < 0.05",Yes
+548,короткий ответ,4,"Identify all the proper nouns in the given text. for each proper noun, tell me its part-of-speech tag.",Part-of-speech tag: Noun,Noun
+552,короткий ответ,1,Which number is missing from the following sequence?,,7
+555,короткий ответ,3,Which of these cities have more than 2 million people living there?,"List: New York, Los Angeles, Chicago, Houston",(a)
+559,короткий ответ,1,Predict if a stock price will go up or down tomorrow based on the latest financial report. output u for up and d for down.,"Financial report: The company reported a net loss of $0.5 million for the quarter, compared to a profit of $0.4 million in the same period last year.",d
+561,короткий ответ,1,Classify the category of the website given the domain name. output one of the following: 1) travel; 2) finance; 3) sports; 4) technology; 5) entertainment; 6) shopping; 7) health & fitness; 8) news; 9) others.,Domain name: healthfitness.org,7
+566,короткий ответ,1,"Count all possible permutations of the following set: {1,2,3}.",,6
+570,длинный ответ,619,Write a script to create a table of contents for a book based on chapter titles.,,"Chapter 1 - Introduction
+Chapter 2 - The Basics of Python
+Chapter 3 - Strings and Lists
+Chapter 4 - Tuples, Dictionaries, Sets, and Maps
+Chapter 5 - Functions
+Chapter 6 - Classes and Objects
+Chapter 7 - Modules
+Chapter 8 - Exceptions
+Chapter 9 - Regular Expressions
+Chapter 10 - Files
+Chapter 11 - Networking
+Chapter 12 - Multithreading
+Chapter 13 - Databases
+Chapter 14 - GUI Programming with Tkinter
+Chapter 15 - Data Visualization
+Chapter 16 - Scientific Computing
+Chapter 17 - Web Development
+Chapter 18 - Testing and Debugging
+Chapter 19 - Performance Tuning
+Chapter 20 - Best Practices
+Chapter 21 - Final Thoughts"
+580,короткий ответ,2,You are given an array of integers. find out if there are any duplicates in this array.,"Array: [1, 2, 3, 4, 5]",No
+582,короткий ответ,1,"Given an input string of lowercase letters, output the corresponding uppercase letter (in ascii order).",a,A
+583,короткий ответ,1,"Tell me if the word has any negative meaning, such as ""no"", ""don't"", etc. output 1 for yes and 0 otherwise.",Word: yes,0
+585,короткий ответ,1,Write the letter that corresponds to the following number.,Number: 4,D
+587,короткий ответ,1,Describe the situation below.,"You are given a list of numbers. The sum of the first and last number is 10, and the sum of the middle two numbers is 20. Find the missing number.",5
+590,короткий ответ,3,Is it possible that the patient has the disease? yes or no.,Diagnosis: The patient has the disease.,yes
+592,короткий ответ,4,"Predict whether the stock price will go up or down after 1 day, 2 days and 3 days respectively.","Time period: 2 days
+Stock price: $10.00",Down
+594,короткий ответ,1,"Given a sequence of integers, find the median.","[-2, -1, 0, 1, 2]",0
+601,короткий ответ,1,"Classify the mood of the user based on the utterance. output 1 for happy, 2 for sad, 3 for angry, 4 for excited, 5 for bored.",Utterance: I am so happy to be here today.,1
+604,короткий ответ,1,"Identify if the following number is prime or not. output 1 for prime, 0 for composite.",Number: 13,1
+607,короткий ответ,2,"Given two strings, check if they are anagrams of each other. you may assume that both strings have same length.","Strings: ""hello"" and ""olleh""",No
+608,короткий ответ,3,Calculate the average rating given by users on the site.,"[4, 5, 3, 4]",3.5
+614,короткий ответ,2,"Is this email relevant to you? you can answer ""yes"" or ""no"".",Email: Check out our amazing new sale! We've got discounts on all of your favorite products.,No
+616,короткий ответ,1,"Tell me if the sentence is related to technology or not. output 1 if it is, output 0 otherwise.",Sentence: I am going to the beach this weekend.,0
+620,короткий ответ,1,"Given a set of sentences, tell me which one sounds more natural. output index of the correct sentence.","Sentence: I want to go to the movies tonight.
+Sentence: I wanna go to the movies tonight.",4
+624,короткий ответ,1,"Find out if there is any palindrome number between 1 and 1000000. output 0 if not, and 1 if yes.",Number: 999998,0
+625,короткий ответ,4,"Write a function that takes two lists, compares them element by element, and outputs true if they are equal or false otherwise.","[1, 2, 3] and [2, 4, 6]",True
+627,длинный ответ,1188,Explain why does it take so long for someone to get a phd degree.,,"A PhD is a doctorate degree, which is awarded to students who have completed a program of study demonstrating their expertise in a specific field. The most common type of PhD is the Doctor of Philosophy (PhD), which takes about four years to complete.
+
+The first step towards getting a PhD is to get accepted into a PhD program. This involves writing an application letter and submitting it with your CV/resume, transcripts, letters of recommendation, etc. You will also need to take some tests such as GRE or GMAT.
+
+Once you are accepted into a PhD program, you will be required to take classes for two years. These classes will help you develop the skills needed to conduct research. In addition, you will be required to take classes that will help you develop your own research project.
+
+After completing these classes, you will be required to write a dissertation. A dissertation is a document that describes your research project. It should include background information on the topic, methods used, results obtained, and conclusions drawn.
+
+Finally, you will defend your dissertation before a committee of professors. If they approve of your dissertation, you will be awarded a PhD."
+630,длинный ответ,579,"Is it possible for you to have an extra day off this week? 11) what do you think of our new products? 12) how would you describe your job in one word? 13) which part of the city are you living in? 14) who do you know at ""google""? 15) are you satisfied with our services?",,"1) Yes, I can have an extra day off this week.
+2) I think our new products are great!
+3) My job is challenging.
+4) I live in the city center.
+5) I know a lot of people at Google.
+6) I am satisfied with your services.
+7) I am not sure if I can get an extra day off this week.
+8) I don't like our new products.
+9) I work for a startup company.
+10) I live in the suburbs.
+11) I am very happy with my current job.
+12) I would describe my job as challenging.
+13) I am living in the suburbs.
+14) I don't know anyone at Google.
+15) I am not sure if I can get an extra day off this week."
+633,короткий ответ,3,Is this an advertisement email?,Email: We are offering a special discount on our new line of smart watches.,Yes
+638,короткий ответ,3,Which one is not a proper fraction?,Fraction: 4/5,(d)
+641,короткий ответ,3,"Given an array of numbers, tell me if there exists a number which divides all elements of the given array. for example: [1,2] => yes [3,4] => no","Array: [1,2]",yes
+643,короткий ответ,1,"Given a sentence, identify which emotion does it express? output 1 for each type of answer and 0 otherwise.",Sentence: I am very sad today.,0
+644,короткий ответ,4,What would be your response to the following question?,Question: What is the sum of all the numbers from 1 to 100?,5050
+658,длинный ответ,711,"You are going to write a letter to your best friend, tell him what's happening in your life right now.",,"Dear [Best Friend],
+I am writing to you because I have something important to tell you. I hope you are doing well and enjoying your life.
+I am very happy to say that I got a new job recently, which is a big step for me. It's a great opportunity for me to learn more about the industry and grow professionally. I will be working with some of the best people in the business, so I'm really excited about it.
+I also want to let you know that I've been dating someone recently. Her name is [Her Name]. She is a wonderful person and we get along very well. We have been together for almost two months now. I think she is the one.
+I hope everything is going well with you. Please keep in touch.
+Sincerely,
+[Your Name]"
+659,короткий ответ,3,Is the document written in english?,Document: I am going to the store.,Yes
+661,короткий ответ,4,Detect spam emails based on keywords in them.,Email: I am a Nigerian prince and I need your help to transfer my money out of the country.,Spam
+670,короткий ответ,3,Is the document in a language?,Document: I am going to the store.,Yes
+672,длинный ответ,505,"You need to give me a recipe for making spaghetti sauce. include all ingredients, cooking time, etc.",,"Ingredients:
+- 1/2 cup of olive oil
+- 2 cloves of garlic, minced
+- 1 onion, diced
+- 1 green bell pepper, diced
+- 1 red bell pepper, diced
+- 1 yellow bell pepper, diced
+- 1 can (28 oz) crushed tomatoes
+- 1 can (6 oz) tomato paste
+- 1 teaspoon dried oregano
+- 1 teaspoon dried basil
+- 1 teaspoon salt
+- 1/2 teaspoon black pepper
+- 1 bay leaf
+- 1 pound ground beef
+- 1 pound Italian sausage
+- 1 pound hot Italian sausage
+- 1 pound mild Italian sausage
+- 1 pound sweet Italian sausage
+Cooking time: 30 minutes"
+673,короткий ответ,4,"Is this comment spam? if yes, output true, if no, output false.",Comment: I am looking for a job. Please contact me if you have any openings.,True
+685,короткий ответ,3,"Identify if the following text contains any of the words: 'or', 'and', 'the'.","Text: I went to the store and bought some milk, bread, and eggs.",Yes
+695,короткий ответ,3,"Detect if the sentence contains slang. if yes, explain its meaning. otherwise, output ""no such slang detected.""",Sentence: I'm going to get my swerve on.,yes
+700,короткий ответ,1,"The input is an integer from 1 to 10, output the corresponding number of fingers raised by hand.",Input: 7,6
+702,короткий ответ,2,"A palindrome is a string that reads the same forward and backward. given a string, tell me if it is a palindrome or not.",String: aaaab,No
+709,короткий ответ,1,"Select a, b, c or d.",Question: What is the capital of France?,a
+710,короткий ответ,4,Is this restaurant good or not?,Restaurant: I had a great experience at this restaurant. The food was delicious and the service was excellent.,Good
+711,короткий ответ,1,Tell me which of these statements are true? output the index of the statement that is true.,"Statement: If a number is divisible by 3, then it is also divisible by 6.",2
+712,длинный ответ,719,Write a letter to the editor about how students can reduce their stress level during exam period.,,"Dear Editor,
+As a student who is currently studying for exams, I would like to share my experience on how to reduce stress during exam period. First of all, it is important to set realistic goals and expectations. It is also important to plan ahead and schedule time for revision. For example, you can allocate one hour per day to revise your notes. In addition, it is important to take breaks when revising. You should not spend more than two hours at a time revising. Finally, it is important to get enough sleep. If you are feeling stressed, try to relax by listening to music or going for a walk.
+I hope that this article will help students to reduce their stress level during exam period.
+Best Regards,
+[Your Name]"
+717,короткий ответ,1,"Find a number that is divisible by 2, 3, 4, 5 and 6. output this number.",Number: 15,5
+719,короткий ответ,1,Find out which of the following sentences has a grammatical error. output the number of the sentence and its content.,Sentence: I have a lot of homework today.,3
+728,короткий ответ,3,"Given a list of symptoms, diagnose the disease.","Symptoms: Fever, sore throat, and cough.",Flu
+732,короткий ответ,3,"Question: what is the last word in the following sentence? ""and i think that you can do it too."" answer",,you
+733,длинный ответ,758,Find out about a famous person from your country and write an article about him/her.,,"Article: Confucius (551 BC - 479 BC) was a Chinese teacher, editor, politician, and philosopher of the Spring and Autumn period of Chinese history. He is traditionally credited with having authored or edited many of the Chinese classic texts including all of the Five Classics. Confucius's philosophy emphasized personal and governmental morality, correctness of social relationships, justice and sincerity. His followers competed successfully with many other schools during the Hundred Schools of Thought era only to be suppressed in favor of the Legalists during the Qin Dynasty. Following the victory of Han over Chu after the collapse of Qin, Confucius's thoughts received official sanction and were further developed into a system known as Confucianism."
+736,короткий ответ,3,Select the best answer from the following choices.,"Question: What is the largest planet in our solar system?
+A) Earth
+B) Saturn
+C) Mars
+D) Jupiter",(b)
+745,короткий ответ,3,Compute the factorial of 5!,,120
+747,короткий ответ,1,"Predict whether an email is important or not. important emails are those that have subject line starting with 'urgent', 'high priority' etc. output 1 if yes, else 0.","Email subject line: Hi, how are you?",0
+748,короткий ответ,2,Write an algorithm that takes as input a string and outputs whether the string contains any vowel or not.,"Input: ""Hello World""
+Output: Yes",No
+750,короткий ответ,3,"Given a list of words and their definitions, find out which word has the same definition as another one.","List: ['cat', 'animal', 'pet', 'feline']",pet
+760,короткий ответ,3,Is the author of this article a native english speaker? yes or no?,Article: The United States has withdrawn from the Paris Climate Agreement.,yes
+769,короткий ответ,4,Write down the number of letters and syllables in each word.,Word: I am a student who loves to learn new things.,"6, 7"
+771,короткий ответ,1,"Given an array, write a python program that returns the maximum element in the array.","[-2, -1, 0, 1, 2]",1
+775,короткий ответ,3,Tell me if this comment violates our terms of service. which one?,Comment: I am not happy with the service you provided. You should improve your customer support.,Yes
+782,короткий ответ,1,"Classify the following sentence into one of these categories: 1) i am going to watch a movie 2) i have watched a movie 3) i will be watching a movie 4) i had watched a movie 5) i was watching a movie 6) i watched a movie 7) i do not like movies 12. tell me if there is a restaurant in the following address or not. 13. answer a yes or no question about whether this is a sports article or not. 14. select the news with most comments in the past week, output its index. 15. you are given two addresses. one is the location of the business and another is the location of the competitor. which of them has more customers?",Sentence: I do not like movies.,7
+783,короткий ответ,1,What is the category of the word? output 1 - 4 for each category.,"Word: ""A""",2
+788,длинный ответ,1144,Describe how you would explain a complex concept like time travel to someone with no background in science.,,"Hi [Name],
+I’m glad you asked me about time travel. It’s a fascinating subject, and I think it would be great to talk more about it.
+
+Time is one of the most fundamental concepts in physics. It’s what gives rise to causality, which is why we can say that event A causes event B. Time also plays an important role in thermodynamics, where it’s used to define temperature.
+
+The way physicists usually describe time is by using a mathematical object called a “spacetime interval”. This is basically just a number that represents how much time has passed between two events. For example, if you were to measure the distance between New York City and San Francisco, you could use miles as your spacetime interval. If you were to measure the distance between New York City and London, you could use kilometers as your spacetime interval.
+
+Now, imagine that you have a device that allows you to move forward or backward in time. You could use this device to create a spacetime interval that’s negative, which means that you’ve traveled back in time. In fact, there are some theories in physics that suggest that time travel might actually be possible!"
+797,короткий ответ,3,"Classify the user into one of the following categories: man, woman, student, employed, unemployed, retired, self-employed, government employee, military, freelancer, unclassifiable.","Gender: Male
+Age: 30-40
+Occupation: Self-employed
+Employment status: Freelancer",Man
+803,короткий ответ,3,"Predict whether i will watch this movie or not. output ""yes"" or ""no"".",Movie: The Avengers,Yes
+805,короткий ответ,3,Explain the social stereotype of the following profession. (this task will be used as a benchmark.),"Profession: Accountant
+Social stereotype: Accountants are boring and uninteresting.",(a)
+807,короткий ответ,4,"Given a sentence, output its most frequently used word.",Sentence: The cat is on the mat.,"""on"""
+811,короткий ответ,2,"Given two numbers, return the greatest common divisor of them.","-2, -3",-1
+816,короткий ответ,2,"Tell me whether the given tweet is sarcastic or not. output 1 for sarcastic, and 0 for not.",Tweet: The new iPhone is a piece of junk. I am going to return it.,No
+818,короткий ответ,2,Predict if the given person will win in the election.,Candidate: Hillary Clinton,No
+825,короткий ответ,1,Write a function that takes an integer as input and returns the number of hours it took to reach that number.,100,3
+827,короткий ответ,2,Is the comment on reddit upvoted? yes or no.,Comment: This update is terrible. The app crashes every time I try to use it.,no
+828,короткий ответ,1,"Given two strings, tell me if they are anagrams or not. output 1 - 4 for each case.","Strings: ""hello"" and ""elloh""",2
+829,короткий ответ,3,"Tell me what kind of business this text belongs to. output ""technology"", ""finance"", ""retail"", ""travel"", ""sports"", ""food"", ""fashion"", ""automotive"", ""pharmaceuticals"", ""consumer goods"", ""services"".",Text: I just bought the new iPhone and it is amazing!,(d)
+831,короткий ответ,1,Classify whether a user is satisfied with the service given an utterance. output 1 - 4 for each category.,Utterance: I am not sure how to rate the service.,4
+833,короткий ответ,1,"Predict whether the movie will be successful at box office. output 1 if yes, else 0.",Movie: The movie is based on a book that was not very well received by critics. It has a small budget and no major stars.,0
+835,короткий ответ,1,The next number in the sequence is 6 more than twice the previous number. what is the first number?,"Sequence: 1, 3, 6, 12, 24, 48",2
+836,короткий ответ,3,"Create a program to detect if there is any potential grammar error in a sentence. if so, output the part where the mistake occurs along with its correction. else, output no.","Sentence: I am going to the store.
+Correction: I am going to the store.",Yes
+841,короткий ответ,3,Find all of the possible answers for this question.,Question: What is the capital of Canada?,(c)
+843,короткий ответ,2,Find a number such that there are no two adjacent numbers whose sum is less than or equal to it.,"[-2, -1, 0, 1, 2]",-1
+850,короткий ответ,3,Give me a word that is an antonym of the following words.,Word: Happy,Sad
+854,короткий ответ,3,Classify if the user will use your app again after one day.,Reason: I really enjoyed using the app. It was very helpful and easy to use.,Yes
+867,короткий ответ,3,Choose one of these statements and support it with evidence.,"Statement: The United States is the fourth most populous country in the world.
+Support: It has a population of more than 325 million people.",(d)
+869,короткий ответ,1,Create a program that will take as input a number n and output how many times does the sum of digits of n repeat itself when expressed in decimal form.,n = 9876543210,4
+882,длинный ответ,507,What is your favorite feature in python? explain why.,,"My favorite feature in Python is the ability to create classes and objects. I like this because it allows me to create my own data types, which can be very useful for modeling real-world problems. For example, if you are writing a program that simulates a game of chess, you might want to create a class called ""Piece"" that represents each type of piece on the board (i.e. pawns, rooks, knights, bishops, etc.). This way, you can easily keep track of how many pieces of each type are currently on the board."
+884,длинный ответ,967,Write an essay about how to improve your favorite sports team (or other organization).,,"Essay: The New York Knicks are a professional basketball team based in New York City. They play in the Atlantic Division of the Eastern Conference in the National Basketball Association (NBA). The team was established in 1946 as one of the founding members of the Basketball Association of America, which became the NBA after merging with the rival National Basketball League in 1949. The team has had some periods of success, winning two championships in 1970 and 1973. However, it has struggled through much of its existence, including a 12-year playoff drought from 1981 to 1992.
+The Knicks were successful early in their history, culminating in two consecutive appearances in the NBA Finals in 1969 and 1970. The team began struggling shortly thereafter, and did not win another division title until 2012. In 2013, the franchise won its first NBA championship. As of 2018, the Knicks have won two NBA championships, four conference titles, and 18 division titles."
+888,короткий ответ,3,"Use machine learning to predict whether the next move will be a checkmate or not. you can use any algorithm you want, but it should be trained on data from real games of chess.",Move: Rb1,Yes
+890,короткий ответ,2,"Can you find a valid word formed by joining two given letters together? output 1 for yes, and 0 for no.","Letters: a, b
+Word: ba",No
+898,короткий ответ,1,Come up with an algorithm for getting the highest number possible from a set of numbers.,"[1, 2, 3]",6
+901,короткий ответ,3,Find out whether the given sentence has any grammar error or not.,Sentence: I am going to the store.,Yes
+906,короткий ответ,4,"Given a number, return the word that represents the given number.",0,Zero
+908,короткий ответ,3,Choose the most suitable answer from the list below. (the number in brackets indicates how many answers are available.),"Question: What is the capital of France?
+A. Paris (1)
+B. London (2)
+C. Berlin (3)
+D. Rome (4)",(a)
+917,короткий ответ,1,"Classify the sentiment of each sentence. output as 1 for positive, 2 for negative, 3 for neutral.",Sentence: I love the new iPhone. It is so much better than my old phone.,1
+920,короткий ответ,2,"Output ""yes"" if the statement is true and ""no"" otherwise.",Statement: The sum of two odd numbers is an even number.,No
+923,короткий ответ,1,"Given an array of integers, write a function to find its sum.","[1, 2, 3]",6
+924,короткий ответ,3,Which of these tasks will take the longest to complete?,,(a)
+925,короткий ответ,1,Find the product that is cheaper.,"[1, 2, 3, 4]",3
+937,длинный ответ,955,"Write an essay on the topic: ""how i can make money by working from home?""",,"Working from home is a great way to make money. I have been working from home for the past few years and it has been very rewarding. I am able to spend more time with my family, while still making a good living. There are many different ways to work from home. Some of them include writing articles, designing websites, or even selling products online. The best part about working from home is that you can do it whenever you want. You don’t have to worry about getting up early in the morning to go to an office. You can set your own hours and work when you feel like it. Working from home also gives you the freedom to choose what you want to do. If you get tired of one job, you can always find another one. It is important to remember that working from home does not mean that you will be rich overnight. It takes hard work and dedication to succeed. However, if you put in the effort, you will be rewarded.
+I hope this article was helpful. Good luck!"
+938,короткий ответ,4,"Given a sentence, output all nouns in the sentence and their part of speech labels. part of speech labels include noun, verb, adjective, pronoun, determiner, adverb, conjunction, interjection. here is an example: john likes playing basketball. the nouns are: john (noun), likes (verb), playing (verb), basketball (noun).",Sentence: I like playing basketball.,verb
+948,короткий ответ,3,"Find out whether or not a person has been married before by answering this question: ""what is your marital status?"" (1 = never married; 2 = widowed; 3 = divorced; 4 = separated)",Person's marital status: divorced,(3)
+949,короткий ответ,4,"What is the purpose of ""else"" in this code?","Code: if x == 0:
+print(""x is zero"")
+else:
+print(""x is not zero"")",else
+955,короткий ответ,3,Choose one of the following options: a - yes b - no c - maybe d - i don't know,Question: Are there any prime numbers between 1 and 10?,(d)
+968,короткий ответ,2,Tell if the word has same meaning as another word or not.,"Word: ""Cake""",No
+970,короткий ответ,1,"Given an array of integers, find the minimum number that can be divided by each integer without remainder.","[1, 2, 3]",1
+974,короткий ответ,1,"Tell me if the following text is positive, negative or neutral. output 0 for negative, 1 for positive and 2 for neutral.",Text: The weather in San Francisco is really nice today.,1
+981,короткий ответ,4,"Tell whether a given word is an adjective, verb, noun, etc. output the pos tag.",Word: run,verb
+982,короткий ответ,3,"Is there any chance that i can get pregnant with my husband tonight? (hint: your program should return ""yes"" if the woman's ovulation period is between 10 pm and 6 am)",,Yes
+985,короткий ответ,3,Choose an answer that best completes the given sentence.,"Sentence: The company's new product is a great success.
+Answer: The company's new product is a great success because it has been well received by the market.",(a)
+987,короткий ответ,4,"If i give you a series of numbers, can you tell me if they are even or odd?","List: 1, 2, 3, 4, 5, 6",Even
+989,короткий ответ,2,"Prove that it's impossible to create a triangle with side lengths 3, 4, 5 using straight edge and compass.","Proof: Let's assume that we can create a triangle with side lengths 3, 4, 5 using straight edge and compass. We will show that this is possible by contradiction. Assume that we have created such a triangle. Then the sum of its angles must be 180 degrees. Since the third side is longer than the first two, the largest angle must be bigger than the smallest one. So the largest angle must be more than 60 degrees. But this contradicts the fact that we used only straight edge and compass to construct it. Therefore, it's possible to create a triangle with side lengths 3, 4, 5 using straight edge and compass.",No
+991,короткий ответ,1,"Given a word, find its frequency in all documents.","""aardvark""",1
+998,длинный ответ,1317,Find all the dates in the text. different dates should be separated by semicolons.,,"Text: I was born on the 4th of July, 1776; and my life has been one of great enjoyment. I have lived to see four generations since I came into this world. I saw George Washington when he was young, and old King George III when he was a little boy. I have seen the invention of the steamboat, the discovery of electricity, and the use of gas for lighting purposes. I have seen the introduction of railroads, and the application of steam power to navigation. I have seen the telegraph, and the telephone. I have seen the ocean covered with ships, and the land covered with railways. I have seen the application of photography to painting, and the perfection of the phonograph. I have seen the building of great cities, and the founding of powerful nations. I have seen the beginning and end of many mighty wars. I have seen the growth of liberty, equality, and fraternity. I have seen the rise and fall of slavery. I have seen the birth and death of despotism. I have seen the triumph of religion over superstition, and science over ignorance. I have seen the human race increase from a few thousand savages in the Stone Age to more than three hundred million civilized people at the present time. I have seen all these things, and yet I am not tired of life.
+I am still as happy as ever, and as hopeful for the future."
+999,короткий ответ,3,"If i give you a line of text, can you tell me which word in the sentence is closest to 100?",Sentence: I am going to the store.,100
